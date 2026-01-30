@@ -1,0 +1,17 @@
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\bin\Debug\net10.0\beer.infraestructure.deps.json
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\bin\Debug\net10.0\beer.infraestructure.dll
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\bin\Debug\net10.0\beer.infraestructure.pdb
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\bin\Debug\net10.0\beer.application.dll
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\bin\Debug\net10.0\beer.domain.dll
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\bin\Debug\net10.0\beer.application.pdb
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\bin\Debug\net10.0\beer.domain.pdb
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.infraestructure.csproj.AssemblyReference.cache
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.infraestructure.AssemblyInfoInputs.cache
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.infraestructure.AssemblyInfo.cs
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.inf.51D2DD8D.Up2Date
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.infraestructure.dll
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\refint\beer.infraestructure.dll
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.infraestructure.pdb
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\ref\beer.infraestructure.dll

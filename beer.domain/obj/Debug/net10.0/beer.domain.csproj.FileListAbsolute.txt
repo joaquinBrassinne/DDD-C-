@@ -1,0 +1,11 @@
+C:\Users\joaqu\source\repos\Beer\beer.domain\bin\Debug\net10.0\beer.domain.deps.json
+C:\Users\joaqu\source\repos\Beer\beer.domain\bin\Debug\net10.0\beer.domain.dll
+C:\Users\joaqu\source\repos\Beer\beer.domain\bin\Debug\net10.0\beer.domain.pdb
+C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\beer.domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\beer.domain.AssemblyInfoInputs.cache
+C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\beer.domain.AssemblyInfo.cs
+C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\beer.domain.csproj.CoreCompileInputs.cache
+C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\beer.domain.dll
+C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\refint\beer.domain.dll
+C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\beer.domain.pdb
+C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\ref\beer.domain.dll

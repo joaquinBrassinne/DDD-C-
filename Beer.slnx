@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="beer.api/beer.api.csproj" />
+  <Project Path="beer.application/beer.application.csproj" />
+  <Project Path="beer.domain/beer.domain.csproj" />
+  <Project Path="beer.infraestructure/beer.infraestructure.csproj" />
+</Solution>

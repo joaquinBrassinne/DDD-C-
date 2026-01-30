@@ -1,0 +1,15 @@
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.application.csproj.AssemblyReference.cache
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.application.AssemblyInfoInputs.cache
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.application.AssemblyInfo.cs
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.application.csproj.CoreCompileInputs.cache
+C:\Users\joaqu\source\repos\Beer\beer.application\bin\Debug\net10.0\beer.application.deps.json
+C:\Users\joaqu\source\repos\Beer\beer.application\bin\Debug\net10.0\beer.application.dll
+C:\Users\joaqu\source\repos\Beer\beer.application\bin\Debug\net10.0\beer.application.pdb
+C:\Users\joaqu\source\repos\Beer\beer.application\bin\Debug\net10.0\beer.domain.dll
+C:\Users\joaqu\source\repos\Beer\beer.application\bin\Debug\net10.0\beer.domain.pdb
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.app.4A6F93BC.Up2Date
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.application.dll
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\refint\beer.application.dll
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.application.pdb
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\ref\beer.application.dll
