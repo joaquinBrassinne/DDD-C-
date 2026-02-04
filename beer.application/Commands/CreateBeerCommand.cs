@@ -1,8 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
+using beer.application.Common;
+using beer.domain.Entities;
 using MediatR;
 
 namespace beer.application.Commands;
 
-public record CreateBeerCommand(string Name, double AlcoholContent) : IRequest<Unit>;
+public record CreateBeerCommand(string Name, double AlcoholContent, int IdClient) : IRequest<Result<int>>;

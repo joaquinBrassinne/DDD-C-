@@ -15,3 +15,4 @@ C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.inf
 C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\refint\beer.infraestructure.dll
 C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.infraestructure.pdb
 C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\ref\beer.infraestructure.dll
+C:\Users\joaqu\source\repos\Beer\beer.infraestructure\obj\Debug\net10.0\beer.infraestructure.sourcelink.json

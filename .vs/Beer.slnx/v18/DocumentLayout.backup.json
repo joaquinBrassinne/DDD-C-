@@ -1,12 +1,190 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\joaqu\\source\\repos\\Beer\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BBA315D-A775-6FC7-CA26-37718B9941A3}|beer.api\\beer.api.csproj|c:\\users\\joaqu\\source\\repos\\beer\\beer.api\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BBA315D-A775-6FC7-CA26-37718B9941A3}|beer.api\\beer.api.csproj|solutionrelative:beer.api\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BBA315D-A775-6FC7-CA26-37718B9941A3}|beer.api\\beer.api.csproj|c:\\users\\joaqu\\source\\repos\\beer\\beer.api\\controllers\\beercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BBA315D-A775-6FC7-CA26-37718B9941A3}|beer.api\\beer.api.csproj|solutionrelative:beer.api\\controllers\\beercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|c:\\users\\joaqu\\source\\repos\\beer\\beer.application\\handlers\\deleteclientcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|solutionrelative:beer.application\\handlers\\deleteclientcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|c:\\users\\joaqu\\source\\repos\\beer\\beer.application\\commands\\deleteclientcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|solutionrelative:beer.application\\commands\\deleteclientcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|c:\\users\\joaqu\\source\\repos\\beer\\beer.application\\handlers\\deletebeercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|solutionrelative:beer.application\\handlers\\deletebeercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|c:\\users\\joaqu\\source\\repos\\beer\\beer.application\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|solutionrelative:beer.application\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59070FB3-62CD-3AC6-94E7-471EF7B550AA}|beer.infraestructure\\beer.infraestructure.csproj|c:\\users\\joaqu\\source\\repos\\beer\\beer.infraestructure\\repositories\\inmemorybeerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59070FB3-62CD-3AC6-94E7-471EF7B550AA}|beer.infraestructure\\beer.infraestructure.csproj|solutionrelative:beer.infraestructure\\repositories\\inmemorybeerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59070FB3-62CD-3AC6-94E7-471EF7B550AA}|beer.infraestructure\\beer.infraestructure.csproj|c:\\users\\joaqu\\source\\repos\\beer\\beer.infraestructure\\repositories\\inmemoryclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59070FB3-62CD-3AC6-94E7-471EF7B550AA}|beer.infraestructure\\beer.infraestructure.csproj|solutionrelative:beer.infraestructure\\repositories\\inmemoryclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|c:\\users\\joaqu\\source\\repos\\beer\\beer.application\\handlers\\createbeercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|solutionrelative:beer.application\\handlers\\createbeercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|c:\\users\\joaqu\\source\\repos\\beer\\beer.application\\commands\\deletebeercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7717566B-6B44-9AA8-E028-384CEA9ECC51}|beer.application\\beer.application.csproj|solutionrelative:beer.application\\commands\\deletebeercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.api\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "beer.api\\Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.api\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "beer.api\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:20:33.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeleteClientCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Handlers\\DeleteClientCommandHandler.cs",
+              "RelativeDocumentMoniker": "beer.application\\Handlers\\DeleteClientCommandHandler.cs",
+              "ToolTip": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Handlers\\DeleteClientCommandHandler.cs",
+              "RelativeToolTip": "beer.application\\Handlers\\DeleteClientCommandHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:50:38.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeleteClientCommand.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Commands\\DeleteClientCommand.cs",
+              "RelativeDocumentMoniker": "beer.application\\Commands\\DeleteClientCommand.cs",
+              "ToolTip": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Commands\\DeleteClientCommand.cs",
+              "RelativeToolTip": "beer.application\\Commands\\DeleteClientCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:49:16.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BeerController.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.api\\Controllers\\BeerController.cs",
+              "RelativeDocumentMoniker": "beer.api\\Controllers\\BeerController.cs",
+              "ToolTip": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.api\\Controllers\\BeerController.cs",
+              "RelativeToolTip": "beer.api\\Controllers\\BeerController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:48:30.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InMemoryClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.infraestructure\\Repositories\\InMemoryClientRepository.cs",
+              "RelativeDocumentMoniker": "beer.infraestructure\\Repositories\\InMemoryClientRepository.cs",
+              "ToolTip": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.infraestructure\\Repositories\\InMemoryClientRepository.cs",
+              "RelativeToolTip": "beer.infraestructure\\Repositories\\InMemoryClientRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:43:00.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "beer.application\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "beer.application\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:39:05.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteBeerCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Handlers\\DeleteBeerCommandHandler.cs",
+              "RelativeDocumentMoniker": "beer.application\\Handlers\\DeleteBeerCommandHandler.cs",
+              "ToolTip": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Handlers\\DeleteBeerCommandHandler.cs",
+              "RelativeToolTip": "beer.application\\Handlers\\DeleteBeerCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:43:58.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InMemoryBeerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.infraestructure\\Repositories\\InMemoryBeerRepository.cs",
+              "RelativeDocumentMoniker": "beer.infraestructure\\Repositories\\InMemoryBeerRepository.cs",
+              "ToolTip": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.infraestructure\\Repositories\\InMemoryBeerRepository.cs",
+              "RelativeToolTip": "beer.infraestructure\\Repositories\\InMemoryBeerRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:40:32.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateBeerCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Handlers\\CreateBeerCommandHandler.cs",
+              "RelativeDocumentMoniker": "beer.application\\Handlers\\CreateBeerCommandHandler.cs",
+              "ToolTip": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Handlers\\CreateBeerCommandHandler.cs",
+              "RelativeToolTip": "beer.application\\Handlers\\CreateBeerCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:45:36.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteBeerCommand.cs",
+              "DocumentMoniker": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Commands\\DeleteBeerCommand.cs",
+              "RelativeDocumentMoniker": "beer.application\\Commands\\DeleteBeerCommand.cs",
+              "ToolTip": "C:\\Users\\joaqu\\source\\repos\\Beer\\beer.application\\Commands\\DeleteBeerCommand.cs",
+              "RelativeToolTip": "beer.application\\Commands\\DeleteBeerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:38:16.252Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

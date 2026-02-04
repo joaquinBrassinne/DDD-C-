@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("beer.application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+414b249973e15b824f2d192be555161f10475b4c")]
 [assembly: System.Reflection.AssemblyProductAttribute("beer.application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("beer.application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

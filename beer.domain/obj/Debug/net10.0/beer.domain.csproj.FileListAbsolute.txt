@@ -9,3 +9,4 @@ C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\beer.domain.dll
 C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\refint\beer.domain.dll
 C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\beer.domain.pdb
 C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\ref\beer.domain.dll
+C:\Users\joaqu\source\repos\Beer\beer.domain\obj\Debug\net10.0\beer.domain.sourcelink.json

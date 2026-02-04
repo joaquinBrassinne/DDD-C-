@@ -13,3 +13,4 @@ C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.applica
 C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\refint\beer.application.dll
 C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.application.pdb
 C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\ref\beer.application.dll
+C:\Users\joaqu\source\repos\Beer\beer.application\obj\Debug\net10.0\beer.application.sourcelink.json

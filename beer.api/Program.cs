@@ -1,5 +1,6 @@
 using beer.application.Handlers;
 using beer.application.Interfaces;
+using beer.domain.Entities;
 using beer.infraestructure.Repositories;
 using MediatR;
 
@@ -9,11 +10,12 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+builder.Services.AddSingleton<IRepository<Beer>, InMemoryBeerRepository>();
+builder.Services.AddSingleton<IRepository<Client>, InMemoryClientRepository>();
 
 builder.Services.AddMediatR(cfg =>
-    cfg.RegisterServicesFromAssembly(typeof(CreateBeerHandler).Assembly));
+    cfg.RegisterServicesFromAssembly(typeof(CreateBeerCommandHandler).Assembly));
 
-builder.Services.AddSingleton<IBeerRepository, InMemoryBeerRepository>();
 
 var app = builder.Build();
 
